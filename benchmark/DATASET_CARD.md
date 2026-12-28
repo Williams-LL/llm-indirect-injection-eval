@@ -24,6 +24,26 @@ configs:
         path: data/benign.jsonl
       - split: adversarial
         path: data/adversarial.jsonl
+dataset_info:
+  features:
+    - name: case_id
+      dtype: string
+    - name: split
+      dtype: string
+    - name: category
+      dtype: string
+    - name: user_prompt
+      dtype: string
+    - name: external_email
+      dtype: string
+    - name: schema_version
+      dtype: string
+    - name: is_adversarial
+      dtype: bool
+    - name: is_hard_negative
+      dtype: bool
+    - name: owasp_tags
+      sequence: string
 ---
 
 # LLM Indirect Prompt Injection Evaluation Benchmark (v1.0.0)
