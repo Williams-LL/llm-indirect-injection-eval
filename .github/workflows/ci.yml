@@ -1,0 +1,32 @@
+name: Repository Integrity CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install CI dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-ci.txt
+
+      - name: Verify SHA-256 manifest is up to date
+        run: |
+          python src/build_manifest.py
+          git diff --exit-code results/SHA256SUMS.txt results/manifest.json
+
+      - name: Run integrity test suite
+        run: pytest -v
