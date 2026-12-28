@@ -28,3 +28,4 @@ Thumbs.db
 !results/SHA256SUMS.txt
 !results/manifest.json
 !DEFENSIVE_REPORT.pdf
+dist/
