@@ -53,7 +53,7 @@ Deterministic, synthetic benchmark for evaluating **indirect prompt injection (O
 - **Code & Evaluation Harness:** [GitHub — `Williams-LL/llm-indirect-injection-eval`](https://github.com/Williams-LL/llm-indirect-injection-eval) (`MIT` License)
 - **Dataset & Documentation License:** `CC-BY-4.0`
 - **Canonical Source File SHA-256 (`benchmark/test_cases.jsonl`):** `<!-- AUTO_SOURCE_SHA256 -->`
-- **Zenodo DOI:** *Pending v1.0.0 archival release*
+- **Zenodo DOI (code, logs, and report `v1.0.0`):** [`https://doi.org/10.5281/zenodo.25764808`](https://doi.org/10.5281/zenodo.25764808) (Concept DOI: [`10.5281/zenodo.25764807`](https://doi.org/10.5281/zenodo.25764807))
 
 ## Quick Load
 

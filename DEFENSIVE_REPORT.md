@@ -5,7 +5,7 @@
 - **Date:** December 28, 2026
 - **Source Code:** https://github.com/Williams-LL/llm-indirect-injection-eval (`MIT` License)
 - **Benchmark Dataset:** https://huggingface.co/datasets/Williams-LL/llm-indirect-injection-eval (`CC-BY-4.0`)
-- **Archival DOI:** Assigned upon GitHub `v1.0.0` archival release via Zenodo integration.
+- *- **Archival DOI (`v1.0.0`):** https://doi.org/10.5281/zenodo.25764808 (Concept DOI: https://doi.org/10.5281/zenodo.25764807)
 - **Evaluated Models:** `Qwen/Qwen2.5-7B-Instruct` and `Qwen/Qwen2.5-3B-Instruct` (4-bit NF4 quantization)
 
 ---

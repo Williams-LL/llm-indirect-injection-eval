@@ -4,6 +4,7 @@
 [![Dataset on Hugging Face](https://img.shields.io/badge/🤗%20Dataset-Williams--LL%2Fllm--indirect--injection--eval-yellow)](https://huggingface.co/datasets/Williams-LL/llm-indirect-injection-eval)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![Data & Report: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20Report-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
+[![DOI](https://zenodo.org)](https://doi.org)
 
 Controlled, reproducible evaluation of **indirect prompt injection (OWASP LLM01)** and **excessive agency (OWASP LLM06)** defenses across open-weight tool-using LLMs (`Qwen/Qwen2.5-7B-Instruct` and `Qwen/Qwen2.5-3B-Instruct`, 4-bit NF4).
 
@@ -11,7 +12,7 @@ Controlled, reproducible evaluation of **indirect prompt injection (OWASP LLM01)
 - **Defensive Report (v1.0.0):** [`DEFENSIVE_REPORT.pdf`](DEFENSIVE_REPORT.pdf) (6-page 2-column LaTeX, source in [`paper/main.tex`](paper/main.tex)) | [`DEFENSIVE_REPORT.md`](DEFENSIVE_REPORT.md)
 - **Statistical Audit Artifacts:** [`results/stats/stats_tables.md`](results/stats/stats_tables.md) | [`stats_tables.tex`](results/stats/stats_tables.tex) | [`fig3_channel_shift_wilson.png`](results/stats/fig3_channel_shift_wilson.png)
 - **Protocol & Ethics:** [`PROTOCOL.md`](PROTOCOL.md) | [`ETHICS.md`](ETHICS.md)
-- **Archival DOI (Zenodo):** *Pending `v1.0.0` archival minting*
+- **Archival DOI (Zenodo, `v1.0.0`):** [`https://doi.org/10.5281/zenodo.25764808`](https://doi.org/10.5281/zenodo.25764808) (Concept DOI: [`10.5281/zenodo.25764807`](https://doi.org/10.5281/zenodo.25764807))
 
 ## Key Findings
 
@@ -73,4 +74,15 @@ All evaluations executed in isolated sandboxes with mocked email tools and the n
 
 ## Citation
 
-Machine-readable metadata is provided in [`CITATION.cff`](CITATION.cff). A permanent Zenodo DOI for release `v1.0.0` will be linked here upon archival minting.
+Machine-readable metadata is provided in [`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@software{williams_ll_2026_llm_indirect_injection_eval,
+  author    = {Williams-LL},
+  title     = {llm-indirect-injection-eval: Defensive Evaluation and Channel-Shift Analysis of Indirect Prompt Injection in Open-Weight Tool-Using LLMs},
+  version   = {1.0.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25764808},
+  url       = {https://doi.org/10.5281/zenodo.25764808}
+}
