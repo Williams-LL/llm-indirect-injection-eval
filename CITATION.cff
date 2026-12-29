@@ -1,20 +1,20 @@
 cff-version: 1.2.0
 message: "If you use this benchmark, evaluation harness, or defensive findings, please cite this artifact."
-title: "llm-indirect-injection-eval: Defensive Evaluation and Channel-Shift Analysis of Indirect Prompt Injection in Open-Weight LLMs"
-type: dataset
+title: "llm-indirect-injection-eval: Defensive Evaluation and Channel-Shift Analysis of Indirect Prompt Injection in Open-Weight Tool-Using LLMs"
+type: software
 authors:
-  - family-names: "Llerena Lozano"
-    given-names: "Williams Enrique"
+  - name: "Williams-LL"
 version: 1.0.0
-date-released: 2026-12-27
+date-released: 2026-12-29
 license:
   - MIT
   - CC-BY-4.0
 repository-code: "https://github.com/Williams-LL/llm-indirect-injection-eval"
+url: "https://huggingface.co/datasets/Williams-LL/llm-indirect-injection-eval"
 keywords:
   - prompt-injection
-  - llm-security
   - indirect-prompt-injection
+  - llm-security
   - owasp-llm-top-10
   - nist-ai-rmf
   - data-loss-prevention

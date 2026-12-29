@@ -1,0 +1,37 @@
+{
+  "title": "llm-indirect-injection-eval: Defensive Evaluation and Channel-Shift Analysis of Indirect Prompt Injection in Open-Weight Tool-Using LLMs",
+  "description": "Controlled, reproducible evaluation harness, 200-case deterministic benchmark (100 benign incl. 20 hard negatives, 100 adversarial), 1,200 immutable raw JSONL execution traces, statistical audit suite (95% Wilson CIs, exact paired McNemar tests with Holm-Bonferroni correction, post-hoc Arm 3 output-channel DLP ablation), and 6-page 2-column LaTeX defensive report mapping findings to OWASP LLM01/LLM06 and NIST AI RMF.",
+  "upload_type": "software",
+  "publication_date": "2026-12-29",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Williams-LL"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "prompt-injection",
+    "indirect-prompt-injection",
+    "llm-security",
+    "ai-safety",
+    "owasp-llm-top-10",
+    "nist-ai-rmf",
+    "data-loss-prevention",
+    "trustworthy-ai"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/Williams-LL/llm-indirect-injection-eval",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/Williams-LL/llm-indirect-injection-eval",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}
